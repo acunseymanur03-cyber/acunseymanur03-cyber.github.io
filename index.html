@@ -3,82 +3,158 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Official portfolio of Şeymanur Acun — student developer, Python programmer, AI project creator and writer.">
-    <meta name="author" content="Şeymanur Acun">
+
+    <!-- Google Search Console Verification -->
     <meta name="google-site-verification" content="QdFrLw85ypo9TY-SD3sboL_KIE-CVSO5zxIv6y1nJW8" />
-    <title>Şeymanur Acun | Official Portfolio</title>
+
+    <!-- SEO -->
+    <title>Şeymanur Acun | Student, Developer & Independent Research Enthusiast</title>
+
+    <meta name="description" content="Official website of Şeymanur Acun — student, Python developer, CS50P certificate holder, and independent project creator interested in technology, linguistics, and research.">
+
+    <meta name="author" content="Şeymanur Acun">
+
+    <meta name="keywords" content="Şeymanur Acun, Python Developer, CS50P, Lidya AI, Tom Lab, Artificial Intelligence, Linguistics, Student Researcher">
+
+    <link rel="canonical" href="https://acunseymanur03-cyber.github.io/">
+
+    <meta property="og:title" content="Şeymanur Acun | Official Website">
+    <meta property="og:description" content="Projects, writing, learning, and independent research.">
+    <meta property="og:url" content="https://acunseymanur03-cyber.github.io/">
+    <meta property="og:type" content="website">
 
     <style>
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
         }
 
         body {
-            font-family: Arial, sans-serif;
-            background: #f7f8fc;
-            color: #20243a;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #0d1117;
+            color: #e6edf3;
             line-height: 1.7;
         }
 
         header {
-            background: #17213b;
-            color: white;
-            padding: 65px 20px;
+            padding: 70px 20px;
             text-align: center;
+            background: linear-gradient(135deg, #161b22, #172b46);
         }
 
         header h1 {
-            font-size: 38px;
-            margin-bottom: 10px;
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            color: #ffffff;
+            margin-bottom: 12px;
         }
 
         header p {
-            color: #d5ddf0;
+            color: #b8c7dc;
+            font-size: 1.1rem;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 22px;
+            padding: 18px;
+            background: #161b22;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: #58a6ff;
+            text-decoration: none;
+            font-size: 0.95rem;
+        }
+
+        nav a:hover {
+            color: #ffffff;
         }
 
         main {
-            max-width: 850px;
-            margin: 35px auto;
-            padding: 0 20px;
+            max-width: 950px;
+            margin: auto;
+            padding: 25px 20px;
         }
 
         section {
-            background: white;
-            padding: 25px;
-            margin-bottom: 22px;
-            border-radius: 12px;
-            box-shadow: 0 3px 15px rgba(0,0,0,0.04);
+            padding: 38px 0;
+            border-bottom: 1px solid #30363d;
         }
 
         h2 {
-            color: #263d70;
+            color: #58a6ff;
+            font-size: 1.7rem;
+            margin-bottom: 18px;
+        }
+
+        h3 {
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+
+        p {
             margin-bottom: 14px;
+            color: #c9d1d9;
         }
 
-        .project {
-            padding: 13px 0;
-            border-bottom: 1px solid #eeeeee;
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 12px;
+            padding: 22px;
+            margin: 16px 0;
         }
 
-        .project:last-child {
-            border-bottom: none;
-        }
-
-        a {
-            color: #315db5;
+        .card a,
+        .link {
+            color: #58a6ff;
             text-decoration: none;
         }
 
-        a:hover {
+        .card a:hover,
+        .link:hover {
             text-decoration: underline;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1f3552;
+            color: #79c0ff;
+            padding: 5px 11px;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            margin: 4px 3px 4px 0;
         }
 
         footer {
             text-align: center;
-            padding: 25px;
-            color: #687087;
+            padding: 35px 15px;
+            color: #8b949e;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 0.85rem;
+            }
+
+            header {
+                padding: 55px 15px;
+            }
         }
     </style>
 </head>
@@ -87,92 +163,285 @@
 
 <header>
     <h1>Şeymanur Acun</h1>
-    <p>Student Developer | Python & AI Projects | Writer</p>
-    <p>Learning, building and exploring ideas.</p>
+    <p>Student | Python Developer | Independent Project Creator</p>
+    <p>Learning, Building, Exploring.</p>
 </header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#writing">Writing</a>
+    <a href="#interests">Interests</a>
+    <a href="#contact">Contact</a>
+</nav>
 
 <main>
 
-    <section>
-        <h2>About</h2>
+    <section id="about">
+        <h2>About Me</h2>
+
         <p>
-            I am a student developer interested in Python programming,
-            artificial intelligence, linguistics and independent research.
-            I enjoy turning ideas into practical projects and documenting
-            my learning journey.
+            I am Şeymanur Acun, a high school student from Türkiye
+            interested in technology, artificial intelligence,
+            linguistics, and independent research.
         </p>
+
+        <p>
+            I enjoy turning ideas into practical projects and exploring
+            how technology can support learning, creativity, and
+            problem-solving.
+        </p>
+
+        <p>
+            I completed Harvard University's CS50's Introduction to
+            Programming with Python (CS50P) and continue developing
+            my programming and research skills through independent work.
+        </p>
+
+        <p>
+            My long-term interests include linguistics, language and
+            cognition, artificial intelligence, and interdisciplinary
+            research.
+        </p>
+
+        <div>
+            <span class="tag">Python</span>
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Linguistics</span>
+            <span class="tag">Independent Research</span>
+            <span class="tag">Technology</span>
+        </div>
     </section>
 
-    <section>
-        <h2>Education & Learning</h2>
-        <p>
-            Completed Harvard's CS50P course
-            (Introduction to Programming with Python).
-        </p>
-    </section>
 
-    <section>
+    <section id="projects">
         <h2>Projects</h2>
 
-        <div class="project">
+        <div class="card">
             <h3>Lidya AI</h3>
-            <p>An AI assistant project developed with Python and Streamlit.</p>
-            <a href="https://lidya-app-mvwzuntqiuzwvoqyz9w6t3.streamlit.app/">
+
+            <p>
+                An independent AI assistant project designed to bring
+                together different learning and knowledge areas,
+                including language learning, science, mathematics,
+                software development, and anatomy.
+            </p>
+
+            <a href="https://lidya-app-mvwzuntqiuzwvoqyz9w6t3.streamlit.app/"
+               target="_blank" rel="noopener noreferrer">
                 Explore Lidya AI →
             </a>
         </div>
 
-        <div class="project">
+        <div class="card">
             <h3>Tom Lab</h3>
-            <p>An independent maths and science learning project inspired by Pokémon.</p>
-            <a href="https://tom-lab-woxkjbtcatpdmzoia5hv49.streamlit.app/">
+
+            <p>
+                An independent educational mathematics and science
+                project inspired by mathematical ideas and
+                Pokémon-themed experiments.
+            </p>
+
+            <p>
+                It includes interactive explorations of algebra,
+                geometry, calculus, probability, vectors,
+                complex numbers, and more.
+            </p>
+
+            <p>
+                This is an independent fan project and is not
+                affiliated with or endorsed by any other creator.
+            </p>
+
+            <a href="https://tom-lab-woxkjbtcatpdmzoia5hv49.streamlit.app/"
+               target="_blank" rel="noopener noreferrer">
                 Explore Tom Lab →
             </a>
         </div>
 
-        <div class="project">
-            <h3>GitHub Projects</h3>
-            <p>Explore my programming work and open-source projects.</p>
-            <a href="https://github.com/acunseymanur03-cyber">
-                Visit GitHub →
+        <div class="card">
+            <h3>ASTRA-MISSION-TRAINER</h3>
+
+            <p>
+                A solo project developed for NASA Space Apps Challenge
+                2026, exploring educational and interactive approaches
+                to space mission training.
+            </p>
+
+            <a href="https://github.com/acunseymanur03-cyber"
+               target="_blank" rel="noopener noreferrer">
+                View my GitHub profile →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Offline Crisis Kit</h3>
+
+            <p>
+                An independent project exploring how essential
+                emergency information and local communication
+                resources can remain accessible without an
+                internet connection.
+            </p>
+
+            <a href="https://github.com/acunseymanur03-cyber"
+               target="_blank" rel="noopener noreferrer">
+                Explore my GitHub →
             </a>
         </div>
     </section>
 
-    <section>
-        <h2>Writing & Publications</h2>
-        <p>
-            I write about programming, artificial intelligence,
-            learning and technology.
-        </p>
-        <p>
-            <a href="https://medium.com/@acun.seymanur03">Medium</a>
-            |
-            <a href="https://dev.to/seymanuracun">DEV Community</a>
-        </p>
-        <p>
-            Published writing in Uçurum Yayınları.
-            Publication details will be added here.
-        </p>
+
+    <section id="achievements">
+        <h2>Achievements & Learning</h2>
+
+        <div class="card">
+            <h3>CS50's Introduction to Programming with Python</h3>
+
+            <p>
+                Completed Harvard University's CS50P course,
+                developing foundational and practical programming
+                skills with Python.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>NASA Space Apps Challenge 2026</h3>
+
+            <p>
+                Participated as a solo project creator and received
+                a certificate for the ASTRA-MISSION-TRAINER project.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Uçurum Dergi — Published Essay</h3>
+
+            <p>
+                Published an essay titled
+                "İnsanlığın En Büyük Buluşu Yapay Zekâ Değil,
+                Sorumluluk Olabilir mi?"
+                in the November 2026 issue of Uçurum Dergi.
+            </p>
+        </div>
     </section>
 
-    <section>
-        <h2>Connect</h2>
+
+    <section id="writing">
+        <h2>Writing & Publications</h2>
+
+        <div class="card">
+            <h3>Uçurum Dergi</h3>
+
+            <p>
+                "İnsanlığın En Büyük Buluşu Yapay Zekâ Değil,
+                Sorumluluk Olabilir mi?"
+            </p>
+
+            <p>
+                Published in the November 2026 issue.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Medium</h3>
+
+            <p>
+                My writing, ideas, and reflections on technology
+                and learning.
+            </p>
+
+            <a href="https://medium.com/@acun.seymanur03"
+               target="_blank" rel="noopener noreferrer">
+                Read my articles →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>DEV Community</h3>
+
+            <p>
+                Notes and experiences related to programming
+                and technology.
+            </p>
+
+            <a href="https://dev.to/seymanuracun"
+               target="_blank" rel="noopener noreferrer">
+                Visit my DEV profile →
+            </a>
+        </div>
+    </section>
+
+
+    <section id="interests">
+        <h2>Research Interests</h2>
+
         <p>
-            <a href="https://youtube.com/@lidya_8.28">YouTube</a>
-            |
-            <a href="https://github.com/acunseymanur03-cyber">GitHub</a>
-            |
-            <a href="https://medium.com/@acun.seymanur03">Medium</a>
-            |
-            <a href="https://dev.to/seymanuracun">DEV</a>
+            I am particularly interested in exploring connections
+            between language, cognition, culture, and technology.
         </p>
+
+        <p>
+            Areas I hope to investigate further include:
+        </p>
+
+        <div>
+            <span class="tag">Linguistics</span>
+            <span class="tag">Language & Cognition</span>
+            <span class="tag">Artificial Intelligence</span>
+            <span class="tag">Cultural Cognition</span>
+            <span class="tag">Phonetics</span>
+            <span class="tag">Interdisciplinary Research</span>
+        </div>
+    </section>
+
+
+    <section id="contact">
+        <h2>Connect</h2>
+
+        <p>
+            I welcome opportunities to learn, exchange ideas,
+            and connect with people interested in technology,
+            education, and research.
+        </p>
+
+        <div class="card">
+            <p>
+                <a href="https://github.com/acunseymanur03-cyber"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.linkedin.com/in/seymanur-acun/"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+            </p>
+
+            <p>
+                <a href="https://www.instagram.com/lidya_8.28/"
+                   target="_blank" rel="noopener noreferrer">
+                    Instagram
+                </a>
+            </p>
+
+            <p>
+                <a href="https://youtube.com/@lidya_8.28"
+                   target="_blank" rel="noopener noreferrer">
+                    YouTube
+                </a>
+            </p>
+        </div>
     </section>
 
 </main>
 
 <footer>
-    <p>© 2026 Şeymanur Acun | Official Portfolio</p>
+    <p>© 2026 Şeymanur Acun. All rights reserved.</p>
+    <p>Built with curiosity and a love for learning.</p>
 </footer>
 
 </body>
